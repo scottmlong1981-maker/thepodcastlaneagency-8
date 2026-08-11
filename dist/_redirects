@@ -1,0 +1,4 @@
+/guest-requests           /become-a-guest              301!
+/sponsor-opportunities    /become-a-guest#sponsorship  301!
+/contact                  /work-with-us                301!
+/*                        /index.html                  200
